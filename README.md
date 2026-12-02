@@ -5,7 +5,7 @@ A RAG system can be used to retrieve passages to a language model. Despite this,
 
 ## Run the project
 Create and activate the environment:
-
+```bash
 conda env create -f environment.yml
-
 conda activate ragtruth
+```
