@@ -1,0 +1,19 @@
+name: ragtruth
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - torch==2.11.0+cu128
+      - transformers==4.57.1
+      - pytorch-crf==0.7.2
+      - numpy
+      - pandas
+      - matplotlib
+      - scikit-learn
+      - jupyterlab
+      - ipykernel
+variables:
+  PYTHONNOUSERSITE: "1"
